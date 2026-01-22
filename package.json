@@ -1,0 +1,21 @@
+{
+  "name": "resume-automation",
+  "version": "1.0.0",
+  "description": "CLI-based resume automation tool for tailoring resumes to job descriptions",
+  "main": "scripts/generate-pdf.js",
+  "scripts": {
+    "generate-pdf": "node scripts/generate-pdf.js",
+    "generate-pdf:tailored": "node scripts/generate-pdf.js output/tailored-resume.html"
+  },
+  "keywords": [
+    "resume",
+    "automation",
+    "pdf",
+    "job-description"
+  ],
+  "author": "Wonji Seo",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.36.0"
+  }
+}

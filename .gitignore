@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Output files (generated resumes)
+output/
+
+# Personal data (user-specific)
+data/bullets.md
+data/profile.md
+jd/
+templates/resume-template.html
+
+# Original resume files
+*.pdf
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
