@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Template</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    @page {
+      size: letter;
+      margin: 0.45in 0.5in 0.4in 0.5in;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 9.5pt;
+      line-height: 1.18;
+      color: #000;
+      background: #fff;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 0;
+    }
+
+    .name {
+      font-size: 17pt;
+      font-weight: bold;
+      margin-bottom: 0;
+    }
+
+    .contact {
+      font-size: 9.5pt;
+    }
+
+    .contact a {
+      color: #0563C1;
+      text-decoration: underline;
+    }
+
+    .header-line {
+      border-bottom: 1px solid #000;
+      margin: 1px 0 5px 0;
+    }
+
+    .section-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .section-table td {
+      vertical-align: top;
+      padding: 0;
+    }
+
+    .left-cell {
+      width: 78px;
+      min-width: 78px;
+      padding-right: 12px;
+      font-size: 9.5pt;
+    }
+
+    .section-label {
+      font-weight: bold;
+    }
+
+    .edu-block {
+      margin-bottom: 4px;
+    }
+
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .school-name {
+      font-weight: bold;
+    }
+
+    .location {
+      white-space: nowrap;
+      padding-left: 8px;
+    }
+
+    .exp-block {
+      margin-bottom: 5px;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .company {
+      font-weight: bold;
+    }
+
+    .job-title {
+      font-style: italic;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      padding-left: 10px;
+      margin-bottom: 0;
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+    }
+
+    .section-row {
+      margin-bottom: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="name">YOUR NAME</div>
+    <div class="contact">email@example.com • (123) 456-7890 • <a href="https://linkedin.com/in/yourprofile">linkedin.com/in/yourprofile</a></div>
+  </div>
+  <div class="header-line"></div>
+
+  <!-- EDUCATION -->
+  <table class="section-table section-row">
+    <tr>
+      <td class="left-cell"><span class="section-label">EDUCATION</span></td>
+      <td class="right-cell">
+        <div class="edu-block">
+          <div class="edu-header">
+            <span class="school-name">UNIVERSITY NAME</span>
+            <span class="location">City, State</span>
+          </div>
+          <div>School/College Name</div>
+          <div>Degree Name, Expected Month YYYY</div>
+          <ul>
+            <li>Achievement or honor</li>
+            <li>Club membership or leadership role</li>
+            <li>Relevant project or experience</li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- EXPERIENCE Entry 1 -->
+  <table class="section-table section-row">
+    <tr>
+      <td class="left-cell">
+        <span class="section-label">EXPERIENCE</span><br>
+        YYYY-YYYY
+      </td>
+      <td class="right-cell">
+        <div class="exp-block">
+          <div class="exp-header">
+            <span class="company">COMPANY NAME (DESCRIPTION)</span>
+            <span class="location">City, Country</span>
+          </div>
+          <div class="job-title">Job Title</div>
+          <ul>
+            <li>Action verb + what you did + quantified result</li>
+            <li>Led initiative that achieved measurable outcome</li>
+            <li>Built/created/developed something that drove X% improvement</li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- EXPERIENCE Entry 2 -->
+  <table class="section-table section-row">
+    <tr>
+      <td class="left-cell">YYYY-YYYY</td>
+      <td class="right-cell">
+        <div class="exp-block">
+          <div class="exp-header">
+            <span class="company">COMPANY NAME</span>
+            <span class="location">City, Country</span>
+          </div>
+          <div class="job-title">Job Title</div>
+          <ul>
+            <li>Bullet point with action verb and impact</li>
+            <li>Another achievement with quantified result</li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- ADDITIONAL -->
+  <table class="section-table">
+    <tr>
+      <td class="left-cell"><span class="section-label">ADDITIONAL</span></td>
+      <td class="right-cell">
+        <ul>
+          <li>Tools: List your technical skills</li>
+          <li>Personal interest or hobby</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
